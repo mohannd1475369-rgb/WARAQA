@@ -1,0 +1,76 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>وَرَقَة | المكتبة الرقمية</title><link rel="icon" href="/static/favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6edd9;--card:#fffaf0;--br:#5a2e0e;--gold:#c8963e;--ink:#3b2412;--mut:#8a6a4c;--wood:linear-gradient(#8b5a2b,#5a2e0e)}
+*{box-sizing:border-box;margin:0}body{font-family:Tajawal,Tahoma,sans-serif;background:var(--bg);color:var(--ink)}
+header{position:sticky;top:0;z-index:20;background:rgba(246,237,217,.94);backdrop-filter:blur(8px);border-bottom:2px solid var(--gold)}
+.top{display:flex;align-items:center;gap:12px;padding:8px 16px;max-width:1200px;margin:auto}
+.top img{height:54px}.top input{flex:1;padding:10px 14px;border:1.5px solid var(--gold);border-radius:24px;background:#fffdf7;font:inherit;min-width:0}
+.ic{position:relative;background:none;border:0;font-size:22px;cursor:pointer;padding:6px}.ic b{position:absolute;top:-2px;left:-2px;background:var(--br);color:#fff;border-radius:10px;font-size:11px;padding:1px 6px}
+nav{display:flex;gap:6px;overflow-x:auto;padding:0 16px 8px;max-width:1200px;margin:auto;scrollbar-width:none}
+nav button{white-space:nowrap;border:1px solid var(--gold);background:transparent;color:var(--br);padding:6px 14px;border-radius:20px;font:inherit;cursor:pointer;transition:.2s}
+nav button.on,nav button:hover{background:var(--br);color:#fff}
+main{max-width:1200px;margin:auto;padding:18px 16px 60px;animation:fi .35s}@keyframes fi{from{opacity:0;transform:translateY(8px)}}
+h2{font-family:Amiri,serif;font-size:26px;color:var(--br);margin:22px 0 14px}
+.hero{text-align:center;padding:20px 0}.hero img{max-width:280px;width:70%}.hero p{color:var(--mut);margin-top:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:22px 16px}
+.card{background:var(--card);border-radius:10px;padding:10px;position:relative;box-shadow:0 6px 14px rgba(90,46,14,.12);display:flex;flex-direction:column;gap:5px;animation:up .45s both;transition:.25s}
+.card:hover{transform:translateY(-5px)}.card::after{content:"";position:absolute;inset:auto -6px -9px;height:9px;background:var(--wood);border-radius:2px}
+@keyframes up{from{opacity:0;transform:translateY(18px)}}
+.cv{aspect-ratio:2/3;border-radius:6px;background:#e8d9b8 center/cover;overflow:hidden;cursor:pointer}.ph{height:100%;display:flex;align-items:center;justify-content:center;text-align:center;padding:10px;font-family:Amiri,serif;font-size:18px;color:#f6edd9;background:linear-gradient(135deg,#5a2e0e,#8b5a2b);border:3px double var(--gold)}.cv img{width:100%;height:100%;object-fit:cover;opacity:0;transition:.5s}.cv img.l{opacity:1}
+.card h3{font-size:15px;line-height:1.3}.au{font-size:12px;color:var(--mut)}.ds{font-size:12px;color:#6b5238;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.st{color:var(--gold);font-size:13px}.st i{color:var(--mut);font-style:normal;font-size:11px}.pr{font-weight:700;color:var(--br)}
+.row{display:flex;gap:5px}.btn{flex:1;border:0;border-radius:8px;padding:7px 4px;font:inherit;font-size:13px;cursor:pointer;transition:.15s}.btn:active{transform:scale(.93)}
+.b1{background:var(--br);color:#fff}.b2{background:#efe0bf;color:var(--br)}.fav{position:absolute;top:14px;left:14px;background:#fff9;border:0;border-radius:50%;width:30px;height:30px;cursor:pointer;font-size:16px}
+.bd{position:absolute;top:14px;right:14px;background:var(--gold);color:#fff;font-size:11px;padding:2px 8px;border-radius:10px}
+.modal{position:fixed;inset:0;background:#2a160a99;z-index:50;display:flex;align-items:center;justify-content:center;padding:14px;animation:fi .2s}
+.box{background:var(--card);border-radius:14px;max-width:760px;width:100%;max-height:92vh;overflow:auto;padding:20px;position:relative;animation:pop .3s}@keyframes pop{from{transform:scale(.92);opacity:0}}
+.x{position:absolute;top:10px;left:12px;border:0;background:none;font-size:24px;cursor:pointer}.det{display:flex;gap:20px;flex-wrap:wrap}.det .cv{width:220px;flex:none;cursor:default}.det>div:last-child{flex:1;min-width:230px}
+.ver{display:flex;align-items:center;justify-content:space-between;gap:8px;border:1px dashed var(--gold);border-radius:10px;padding:9px 12px;margin-top:8px}
+.ci{display:flex;gap:10px;align-items:center;background:var(--card);padding:10px;border-radius:10px;margin-bottom:8px}.ci span{flex:1}
+.tot{font-size:20px;font-weight:700;margin:14px 0;color:var(--br)}input.t{width:100%;padding:11px;border:1.5px solid var(--gold);border-radius:10px;font:inherit;margin-bottom:10px}
+.wa{background:#25a244;color:#fff;font-size:16px;padding:12px}.empty{text-align:center;color:var(--mut);padding:50px 0}
+#toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);z-index:99;display:flex;flex-direction:column;gap:6px}#toast div{background:var(--br);color:#fff;padding:10px 20px;border-radius:24px;animation:up .3s;box-shadow:0 4px 12px #0004}#toast .er{background:#a33}
+.fly{position:fixed;z-index:90;width:30px;height:44px;border-radius:4px;background:var(--gold);transition:all .7s cubic-bezier(.5,-.3,.7,1);pointer-events:none}
+footer{text-align:center;padding:24px;color:var(--mut);font-size:13px;border-top:1px solid var(--gold)}
+</style></head><body>
+<header><div class="top"><img src="/static/logo.webp" alt="وَرَقَة" onclick="go('home')" style="cursor:pointer"><input id="q" placeholder="ابحث عن كتاب أو مؤلف أو تصنيف..." oninput="Q=this.value;if(Q)V='search';draw()"><button class="ic" onclick="go('favs')">♡<b id="fc">0</b></button><button class="ic" onclick="go('cart')">🛒<b id="cc">0</b></button></div><nav id="nav"></nav></header>
+<main id="m"></main><footer>© وَرَقَة — المكتبة الرقمية</footer><div id="toast"></div>
+<script>
+const $=s=>document.querySelector(s),e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const LS=(k,d)=>{try{return JSON.parse(localStorage[k])}catch{return d}};
+let BK=[],CT=[],CFG={currency:''},cart=LS('wq_cart',[]),fav=LS('wq_fav',[]),V='home',Q='',CAT=null;
+const TY={pdf:'نسخة PDF',audio:'كتاب صوتي',video:'فيديو تعليمي'},NAV=[['home','الرئيسية'],['all','جميع الكتب'],['best','الأكثر مبيعاً'],['new','أحدث الإصدارات'],['audio','الكتب الصوتية'],['video','الفيديوهات'],['cats','التصنيفات'],['favs','المفضلة'],['cart','السلة']];
+const money=n=>Number(n).toLocaleString('ar-EG')+' '+CFG.currency;
+function toast(t,er){const d=document.createElement('div');d.textContent=t;if(er)d.className='er';$('#toast').append(d);setTimeout(()=>d.remove(),2600)}
+function save(){localStorage.wq_cart=JSON.stringify(cart);localStorage.wq_fav=JSON.stringify(fav);$('#cc').textContent=cart.length;$('#fc').textContent=fav.length}
+function go(v,c){V=v;CAT=c||null;Q='';$('#q').value='';draw();scrollTo({top:0,behavior:'smooth'})}
+function stars(r,n){const f=Math.round(r);return `<div class="st">${'★'.repeat(f)}${'☆'.repeat(5-f)} <i>(${n})</i></div>`}
+function minp(b){return Math.min(...Object.values(b.versions))}
+function card(b,i){const t=b.cover?`<img src="/covers/${b.cover.replace('.webp','_t.webp')}" loading="lazy" alt="" onload="this.classList.add('l')">`:`<div class="ph">${e(b.title)}</div>`;
+return `<div class="card" style="animation-delay:${Math.min(i,12)*40}ms"><div class="cv" onclick="detail(${b.id})">${t}</div><button class="fav" onclick="tf(${b.id})">${fav.includes(b.id)?'♥':'♡'}</button>${Object.keys(b.versions).length>1?'<span class="bd">'+Object.keys(b.versions).length+' نسخ</span>':''}<h3>${e(b.title)}</h3><div class="au">${e(b.author)}</div><div class="ds">${e(b.description)}</div>${stars(b.rating,b.rating_count)}<div class="pr">${Object.keys(b.versions).length?'يبدأ من '+money(minp(b)):''}</div><div class="row"><button class="btn b2" onclick="detail(${b.id})">التفاصيل</button><button class="btn b1" onclick="quick(${b.id},event)">+ السلة</button></div></div>`}
+const grid=l=>l.length?`<div class="grid">${l.map(card).join('')}</div>`:'<div class="empty">لا توجد نتائج</div>';
+function draw(){$('#nav').innerHTML=NAV.map(([k,n])=>`<button class="${V==k?'on':''}" onclick="go('${k}')">${n}</button>`).join('');save();let h='',l=BK;
+if(V=='search'){const q=Q.trim().toLowerCase();l=BK.filter(b=>[b.title,b.author,b.category].join(' ').toLowerCase().includes(q));h=`<h2>نتائج البحث</h2>`+grid(l)}
+else if(V=='home')h=`<div class="hero"><img src="/static/logo.webp"><p>مكتبتك الرقمية: كتب، صوتيات، ودروس مرئية</p></div><h2>أحدث الإصدارات</h2>${grid(BK.slice(0,6))}<h2>الأكثر مبيعاً</h2>${grid([...BK].sort((a,b)=>b.sales-a.sales).slice(0,6))}`;
+else if(V=='all')h='<h2>جميع الكتب</h2>'+grid(BK);
+else if(V=='best')h='<h2>الأكثر مبيعاً</h2>'+grid([...BK].sort((a,b)=>b.sales-a.sales));
+else if(V=='new')h='<h2>أحدث الإصدارات</h2>'+grid(BK);
+else if(V=='audio'||V=='video')h=`<h2>${V=='audio'?'الكتب الصوتية':'الفيديوهات التعليمية'}</h2>`+grid(BK.filter(b=>b.versions[V]!=null));
+else if(V=='favs')h='<h2>المفضلة</h2>'+grid(BK.filter(b=>fav.includes(b.id)));
+else if(V=='cats')h='<h2>التصنيفات</h2><div class="row" style="flex-wrap:wrap;margin-bottom:10px">'+CT.map(c=>`<button class="btn ${CAT==c.id?'b1':'b2'}" style="flex:none;padding:8px 18px" onclick="go('cats',${c.id})">${e(c.name)}</button>`).join('')+'</div>'+(CAT?grid(BK.filter(b=>b.category_id==CAT)):'');
+else if(V=='cart')h=cartView();
+$('#m').innerHTML=h}
+function tf(id){fav=fav.includes(id)?fav.filter(x=>x!=id):[...fav,id];draw()}
+function add(id,t,ev){if(cart.some(c=>c.id==id&&c.t==t))return toast('المنتج موجود في السلة','er');cart.push({id,t});save();toast('أُضيف إلى السلة ✓');if(ev){const f=document.createElement('div');f.className='fly';f.style.cssText=`left:${ev.clientX}px;top:${ev.clientY}px`;document.body.append(f);requestAnimationFrame(()=>{const r=$('#cc').getBoundingClientRect();f.style.left=r.left+'px';f.style.top=r.top+'px';f.style.opacity=0;f.style.transform='scale(.2)'});setTimeout(()=>f.remove(),800)}if(V=='cart')draw()}
+function quick(id,ev){const b=BK.find(x=>x.id==id),k=Object.keys(b.versions);k.length==1?add(id,k[0],ev):detail(id)}
+function detail(id){const b=BK.find(x=>x.id==id),k=Object.keys(b.versions);const m=document.createElement('div');m.className='modal';m.onclick=ev=>ev.target==m&&m.remove();
+m.innerHTML=`<div class="box"><button class="x" onclick="this.closest('.modal').remove()">×</button><div class="det"><div class="cv">${b.cover?`<img src="/covers/${b.cover}" onload="this.classList.add('l')">`:`<div class="ph">${e(b.title)}</div>`}</div><div><h2 style="margin-top:0">${e(b.title)}</h2><div class="au">${e(b.author)} · ${e(b.category||'')}</div>${stars(b.rating,b.rating_count)}<p style="margin:10px 0;line-height:1.8;white-space:pre-line">${e(b.description)}</p>${k.map(t=>`<div class="ver"><span>${TY[t]}<br><b class="pr">${money(b.versions[t])}</b></span><button class="btn b1" style="flex:none;padding:8px 16px" onclick="add(${b.id},'${t}',event)">أضف للسلة</button></div>`).join('')}${k.length>1?`<button class="btn b1" style="width:100%;margin-top:10px;padding:10px;background:var(--gold)" onclick="${k.map(t=>`add(${b.id},'${t}')`).join(';')}">شراء جميع النسخ — ${money(k.reduce((s,t)=>s+b.versions[t],0))}</button>`:''}</div></div></div>`;document.body.append(m)}
+function items(){return cart.map(c=>{const b=BK.find(x=>x.id==c.id);return b&&b.versions[c.t]!=null?{...c,b,p:b.versions[c.t]}:null}).filter(Boolean)}
+function cartView(){const it=items();if(!it.length)return'<h2>سلة المشتريات</h2><div class="empty">السلة فارغة 📚</div>';
+return`<h2>سلة المشتريات (${it.length})</h2>`+it.map(i=>`<div class="ci"><span><b>${e(i.b.title)}</b><br><small>${TY[i.t]}</small></span><b>${money(i.p)}</b><button class="ic" onclick="del(${i.id},'${i.t}')">🗑</button></div>`).join('')+`<div class="tot">الإجمالي: ${money(it.reduce((s,i)=>s+i.p,0))}</div><input class="t" id="nm" placeholder="الاسم (اختياري)"><button class="btn wa" style="width:100%" onclick="checkout()">إتمام الطلب عبر واتساب</button>`}
+function del(id,t){cart=cart.filter(c=>!(c.id==id&&c.t==t));draw()}
+async function checkout(){const it=items();try{const r=await fetch('/api/orders',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({customer:$('#nm').value,items:it.map(i=>({book_id:i.id,type:i.t}))})}),j=await r.json();if(!r.ok)throw j.error;cart=[];draw();toast('تم إنشاء الطلب '+j.code);location.href=j.whatsapp}catch(x){toast(x||'تعذر إنشاء الطلب','er')}}
+(async()=>{const[a,b,c]=await Promise.all([fetch('/api/books').then(r=>r.json()),fetch('/api/categories').then(r=>r.json()),fetch('/api/config').then(r=>r.json())]);BK=a;CT=b;CFG=c;draw()})();
+</script></body></html>

@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: waraqa
+    runtime: docker
+    healthCheckPath: /healthz
+    disk: {name: waraqa-data, mountPath: /data, sizeGB: 5}
+    envVars:
+      - {key: ADMIN_PASSWORD, sync: false}
+      - {key: WHATSAPP_NUMBER, sync: false}
+      - {key: CURRENCY, value: ريال}
+      - {key: HTTPS, value: "1"}
